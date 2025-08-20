@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ImageBuilder</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <div id="root"></div>
+  <div class="imagebuilder-app">
+    <!-- Menu Bar -->
+    <div class="menu-bar">
+      <ul class="main-menu">
+        <li class="menu-item" data-menu="file">
+          <span>File</span>
+          <div class="dropdown-menu"></div>
+        </li>
+        <li class="menu-item" data-menu="edit">
+          <span>Edit</span>
+          <div class="dropdown-menu"></div>
+        </li>
+        <!-- Other menu items -->
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Left Toolbar -->
+      <div class="tool-panel">
+        <div class="tool-section">
+          <div class="tool-icons">
+            <div class="tool-icon active" data-tool="move" title="Move Tool (V)">
+              <i class="fas fa-arrows-alt"></i>
+            </div>
+            <div class="tool-icon" data-tool="select" title="Selection Tool (M)">
+              <i class="far fa-square"></i>
+            </div>
+            <div class="tool-icon" data-tool="brush" title="Brush Tool (B)">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <div class="tool-icon" data-tool="eraser" title="Eraser Tool (E)">
+              <i class="fas fa-eraser"></i>
+            </div>
+            <div class="tool-icon" data-tool="text" title="Text Tool (T)">
+              <i class="fas fa-font"></i>
+            </div>
+          </div>
+        </div>
+        <div class="tool-section">
+          <div class="color-picker">
+            <div class="foreground-color" style="background-color: #ff0000;"></div>
+            <div class="background-color" style="background-color: #ffffff;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Canvas Area -->
+      <div class="canvas-container">
+        <div class="canvas-header">
+          <span>Untitled.ib @ 100% (Layer 1, RGB/8*)</span>
+        </div>
+        <div class="canvas-area">
+          <canvas id="main-canvas"></canvas>
+        </div>
+      </div>
+
+      <!-- Right Panel -->
+      <div class="properties-panel">
+        <div class="panel-section">
+          <h4>Layers</h4>
+          <div class="layer-list">
+            <div class="layer active">
+              <div class="layer-thumbnail"></div>
+              <span>Layer 1</span>
+              <div class="layer-visibility">
+                <i class="fas fa-eye"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Status Bar -->
+    <div class="status-bar">
+      <span>Document: Untitled.ib @ 66.7% (RGB/8)</span>
+      <span>ImageBuilder v1.0</span>
+    </div>
+  </div>
+
+  <!-- check the scripts -->
+  <script src="../src/App.js"></script>
+</body>
+
+</html>
