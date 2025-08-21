@@ -1,88 +1,88 @@
-// Variables
-$dark-bg: #2c2c2c;
-$light-bg: #f0f0f0;
-$panel-bg: #e0e0e0;
-$accent-color: #4285f4;
-$text-dark: #333;
-$text-light: #fff;
-$border-color: #ccc;
+// // Variables
+// $dark-bg: #2c2c2c;
+// $light-bg: #f0f0f0;
+// $panel-bg: #e0e0e0;
+// $accent-color: #4285f4;
+// $text-dark: #333;
+// $text-light: #fff;
+// $border-color: #ccc;
 
-// Tool Panel (Left Sidebar)
-.tool-panel {
-  width: 60px;
-  background-color: $light-bg;
-  padding: 10px 0;
-  border-right: 1px solid $border-color;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+// // Tool Panel (Left Sidebar)
+// .tool-panel {
+//   width: 60px;
+//   background-color: $light-bg;
+//   padding: 10px 0;
+//   border-right: 1px solid $border-color;
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
 
-  .tool-section {
-    margin-bottom: 20px;
-    width: 100%;
+//   .tool-section {
+//     margin-bottom: 20px;
+//     width: 100%;
 
-    .tool-icons {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 4px;
+//     .tool-icons {
+//       display: flex;
+//       flex-direction: column;
+//       align-items: center;
+//       gap: 4px;
 
-      .tool-icon {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 40px;
-        height: 40px;
-        background-color: $panel-bg;
-        border-radius: 4px;
-        cursor: pointer;
-        font-size: 18px;
-        position: relative;
+//       .tool-icon {
+//         display: flex;
+//         align-items: center;
+//         justify-content: center;
+//         width: 40px;
+//         height: 40px;
+//         background-color: $panel-bg;
+//         border-radius: 4px;
+//         cursor: pointer;
+//         font-size: 18px;
+//         position: relative;
 
-        &:hover {
-          background-color: darken($panel-bg, 10%);
-        }
+//         &:hover {
+//           background-color: darken($panel-bg, 10%);
+//         }
 
-        &.active {
-          background-color: $accent-color;
-          color: $text-light;
+//         &.active {
+//           background-color: $accent-color;
+//           color: $text-light;
 
-          &::after {
-            content: '';
-            position: absolute;
-            right: -3px;
-            top: 50%;
-            transform: translateY(-50%);
-            width: 3px;
-            height: 20px;
-            background-color: $accent-color;
-            border-radius: 3px 0 0 3px;
-          }
-        }
-      }
-    }
+//           &::after {
+//             content: '';
+//             position: absolute;
+//             right: -3px;
+//             top: 50%;
+//             transform: translateY(-50%);
+//             width: 3px;
+//             height: 20px;
+//             background-color: $accent-color;
+//             border-radius: 3px 0 0 3px;
+//           }
+//         }
+//       }
+//     }
 
-    .color-picker {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
+//     .color-picker {
+//       display: flex;
+//       flex-direction: column;
+//       align-items: center;
+//       gap: 8px;
 
-      .foreground-color,
-      .background-color {
-        width: 30px;
-        height: 30px;
-        border: 2px solid $border-color;
-        cursor: pointer;
-        border-radius: 50%;
-      }
+//       .foreground-color,
+//       .background-color {
+//         width: 30px;
+//         height: 30px;
+//         border: 2px solid $border-color;
+//         cursor: pointer;
+//         border-radius: 50%;
+//       }
 
-      .background-color {
-        margin-top: -10px;
-        margin-left: 10px;
-      }
-    }
-  }
-}
+//       .background-color {
+//         margin-top: -10px;
+//         margin-left: 10px;
+//       }
+//     }
+//   }
+// }
 
-// Rest of your existing SCSS...
+// // Rest of your existing SCSS...

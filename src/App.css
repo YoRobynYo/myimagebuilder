@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tw-animate-css";
+
+/* ImageBuilder App Styles */
+.imagebuilder-app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #2f2f2f;
+  color: #cccccc;
+  overflow: hidden;
+}
+
+.main-workspace {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.center-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.tool-options {
+  background-color: #3c3c3c;
+  border-bottom: 1px solid #1e1e1e;
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #999;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.right-panels {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Global styles for consistency */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #2f2f2f;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
+
+/* Input and select styling */
+input,
+select,
+button {
+  font-family: inherit;
+}
+
+input:focus,
+select:focus,
+button:focus {
+  outline: 1px solid #0078d4;
+  outline-offset: -1px;
+}
